@@ -15,6 +15,7 @@ def test_add_duplicate_id(small_catalog):
 
 def test_find_by_title(small_catalog):
     assert [b.id for b in small_catalog.find_by_title("Python")] == [1]
+    assert [b.id for b in small_catalog.find_by_title("python")] == [1]
     assert small_catalog.find_by_title("存在しない") == []
 
 
